@@ -1,0 +1,38 @@
+# Core ML Framework
+torch>=2.0.0
+transformers>=4.30.0
+huggingface-hub>=0.16.0
+numpy>=1.24.0
+pandas>=2.0.0
+polars>=0.18.0
+
+# Gradient Boosting
+lightgbm>=4.0.0
+xgboost>=2.0.0
+
+# Clustering and Segmentation
+scikit-learn>=1.3.0
+umap-learn>=0.5.3
+
+# API Framework
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# Data Processing
+scipy>=1.11.0
+scikit-survival>=0.22.0
+
+# Model Optimization
+onnxruntime>=1.15.0
+onnx>=1.14.0
+
+# Utilities
+pyyaml>=6.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+
+# Optional
+redis>=5.0.0

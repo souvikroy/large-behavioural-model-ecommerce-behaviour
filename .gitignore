@@ -1,0 +1,96 @@
+# GitHub .gitignore - Keep only Hugging Face deployment files
+# This ensures only HF-related files are tracked in GitHub
+
+# Ignore everything by default
+*
+
+# Include root-level essential files
+!.gitignore
+!README.md
+!requirements.txt
+
+# Include directories
+!docs/
+!src/
+!scripts/
+!examples/
+
+# Include all docs
+!docs/**
+
+# Include src/models directory and HF files
+!src/models/
+!src/models/hf_inference.py
+!src/models/hf_lbm.py
+!src/models/hf_pipeline.py
+!src/models/hf_tokenizer.py
+!src/models/__init__.py
+
+# Include HF deployment scripts
+!scripts/push_to_hub.py
+!scripts/prepare_for_hub.py
+!scripts/prepare_hf_repo.py
+!scripts/create_dummy_checkpoint.py
+!scripts/README.md
+
+# Include HF usage example
+!examples/hf_usage.py
+
+# Exclude everything else
+data/
+models/
+logs/
+notebooks/
+*.csv
+*.parquet
+*.json
+!data/processed/encodings.json
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.bin
+*.safetensors
+config.yaml
+*.yaml
+*.yml
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+env/
+ENV/
+.venv/
+.env
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.ipynb
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.rar
+test/
+tests/
+*_test.py
+*_tests.py

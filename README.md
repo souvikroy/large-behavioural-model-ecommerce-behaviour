@@ -1,3 +1,28 @@
+---
+license: mit
+tags:
+- e-commerce
+- behavioral-modeling
+- transformer
+- recommendation-system
+- sequential-modeling
+- pytorch
+- user-behavior
+- product-recommendation
+- purchase-prediction
+task_categories:
+- sequence-to-sequence
+- recommendation
+- time-series-forecasting
+language:
+- en
+size_categories:
+- 100M<n<1B
+model-index:
+- name: Large Behavioral Model (LBM) for E-commerce
+  results: []
+---
+
 # Large Behavioral Model (LBM) for E-commerce
 
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Model-yellow)](https://huggingface.co/souvik16011991roy/LBM-ecom)
